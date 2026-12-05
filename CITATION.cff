@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this model or its data, please cite the article below."
 title: "tco-jordan: total cost of ownership of gasoline, hybrid and electric cars in Jordan"
 version: 1.0.0
-repository-code: "https://github.com/USERNAME/tco-jordan"
+repository-code: "https://github.com/saed990/tco-jordan"
 authors:
   - family-names: Altawabeyeh
     given-names: Saed
