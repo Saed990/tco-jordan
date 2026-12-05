@@ -4,7 +4,7 @@ title: "tco-jordan: total cost of ownership of gasoline, hybrid and electric car
 version: 1.0.0
 repository-code: "https://github.com/USERNAME/tco-jordan"
 authors:
-  - family-names: Althawabiah
+  - family-names: Altawabeyeh
     given-names: Saed
     affiliation: "Al-Zaytoonah University of Jordan"
 license: MIT
@@ -12,7 +12,14 @@ preferred-citation:
   type: article
   title: "Second owners gain most from electric cars: total cost of ownership of gasoline, hybrid and electric cars in Jordan"
   authors:
-    - family-names: Althawabiah
+    - family-names: Altawabeyeh
       given-names: Saed
+      affiliation: "Al-Zaytoonah University of Jordan"
+    - family-names: Bani Salim
+      given-names: Muath
+      affiliation: "Al-Zaytoonah University of Jordan"
+    - family-names: Manasrah
+      given-names: Ahmad
+      affiliation: "Al-Zaytoonah University of Jordan"
   journal: "Manuscript submitted for publication"
   year: 2026

@@ -4,7 +4,7 @@ Total cost of ownership (TCO) of gasoline, hybrid and battery-electric cars in J
 
 This repository contains the model, the data and the scripts that reproduce every table and figure of
 
-> Althawabiah, S. *Total cost of ownership of gasoline, hybrid and electric cars in Jordan.* Manuscript submitted for publication, 2026.
+> Altawabeyeh, S., Bani Salim, M., Manasrah, A. *Second owners gain most from electric cars: total cost of ownership of gasoline, hybrid and electric cars in Jordan.* Manuscript submitted for publication, 2026.
 
 The model compares a gasoline car (ICEV), a full hybrid (HEV) and a battery-electric car (BEV) bought new at an equal price
 (base case USD 20,000) and kept for fifteen years (base case; 5-20 years analysed). It reports the discounted TCO, break-even purchase prices, the uncertainty of the
