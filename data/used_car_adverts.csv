@@ -1,0 +1,1694 @@
+model,powertrain,age_years,price_jod
+Hyundai Ioniq Electric,BEV,1,23999
+Hyundai Ioniq Electric,BEV,2,19500
+Hyundai Ioniq Electric,BEV,2,19500
+Hyundai Ioniq Electric,BEV,2,20500
+Hyundai Ioniq Electric,BEV,2,22000
+Hyundai Ioniq Electric,BEV,2,22300
+Hyundai Ioniq Electric,BEV,2,22400
+Hyundai Ioniq Electric,BEV,2,22900
+Hyundai Ioniq Electric,BEV,3,16700
+Hyundai Ioniq Electric,BEV,3,17000
+Hyundai Ioniq Electric,BEV,3,17000
+Hyundai Ioniq Electric,BEV,3,18450
+Hyundai Ioniq Electric,BEV,3,18500
+Hyundai Ioniq Electric,BEV,3,18800
+Hyundai Ioniq Electric,BEV,3,18900
+Hyundai Ioniq Electric,BEV,3,19250
+Hyundai Ioniq Electric,BEV,3,19500
+Hyundai Ioniq Electric,BEV,3,19900
+Hyundai Ioniq Electric,BEV,3,19900
+Hyundai Ioniq Electric,BEV,3,20300
+Hyundai Ioniq Electric,BEV,3,20300
+Hyundai Ioniq Electric,BEV,3,20500
+Hyundai Ioniq Electric,BEV,3,20800
+Hyundai Ioniq Electric,BEV,3,20900
+Hyundai Ioniq Electric,BEV,3,21500
+Hyundai Ioniq Electric,BEV,3,21500
+Hyundai Ioniq Electric,BEV,3,21700
+Hyundai Ioniq Electric,BEV,3,21700
+Hyundai Ioniq Electric,BEV,3,22300
+Hyundai Ioniq Electric,BEV,3,22400
+Hyundai Ioniq Electric,BEV,3,22500
+Hyundai Ioniq Electric,BEV,3,24500
+Hyundai Ioniq Electric,BEV,3,24500
+Hyundai Ioniq Electric,BEV,3,24500
+Hyundai Ioniq Electric,BEV,5,13500
+Hyundai Ioniq Electric,BEV,5,13500
+Hyundai Ioniq Electric,BEV,5,15000
+Hyundai Ioniq Electric,BEV,5,15400
+Hyundai Ioniq Electric,BEV,5,15500
+Hyundai Ioniq Electric,BEV,5,15500
+Hyundai Ioniq Electric,BEV,5,15700
+Hyundai Ioniq Electric,BEV,5,16000
+Hyundai Ioniq Electric,BEV,5,16000
+Hyundai Ioniq Electric,BEV,5,16250
+Hyundai Ioniq Electric,BEV,5,16300
+Hyundai Ioniq Electric,BEV,5,16500
+Hyundai Ioniq Electric,BEV,5,16700
+Hyundai Ioniq Electric,BEV,5,17200
+Hyundai Ioniq Electric,BEV,6,10400
+Hyundai Ioniq Electric,BEV,6,12600
+Hyundai Ioniq Electric,BEV,6,13150
+Hyundai Ioniq Electric,BEV,6,14600
+Hyundai Ioniq Electric,BEV,7,10000
+Hyundai Ioniq Electric,BEV,7,10900
+Hyundai Ioniq Electric,BEV,7,11000
+Hyundai Ioniq Electric,BEV,7,11000
+Hyundai Ioniq Electric,BEV,7,11500
+Hyundai Ioniq Electric,BEV,7,11500
+Hyundai Ioniq Electric,BEV,7,12300
+Hyundai Ioniq Electric,BEV,7,12300
+Hyundai Ioniq Electric,BEV,7,12800
+Hyundai Ioniq Electric,BEV,7,12900
+Hyundai Ioniq Electric,BEV,7,13000
+Hyundai Ioniq Electric,BEV,7,13500
+Hyundai Ioniq Electric,BEV,8,10500
+Hyundai Ioniq Electric,BEV,8,10500
+Hyundai Ioniq Electric,BEV,8,10900
+Hyundai Ioniq Electric,BEV,8,11250
+Hyundai Ioniq Electric,BEV,8,11500
+Hyundai Ioniq Electric,BEV,8,11600
+Hyundai Ioniq Electric,BEV,8,11600
+Hyundai Ioniq Electric,BEV,8,12200
+Hyundai Ioniq Electric,BEV,8,12300
+Hyundai Ioniq Electric,BEV,8,12500
+Hyundai Ioniq Electric,BEV,8,13000
+Hyundai Ioniq Electric,BEV,8,13000
+Nissan Leaf,BEV,2,11900
+Nissan Leaf,BEV,2,13800
+Nissan Leaf,BEV,2,15400
+Nissan Leaf,BEV,2,16300
+Nissan Leaf,BEV,2,16600
+Nissan Leaf,BEV,3,11900
+Nissan Leaf,BEV,3,11900
+Nissan Leaf,BEV,3,13600
+Nissan Leaf,BEV,3,15100
+Nissan Leaf,BEV,4,15000
+Nissan Leaf,BEV,5,13300
+Nissan Leaf,BEV,5,13500
+Nissan Leaf,BEV,5,14500
+Nissan Leaf,BEV,5,14500
+Nissan Leaf,BEV,5,14750
+Nissan Leaf,BEV,5,15000
+Nissan Leaf,BEV,6,7000
+Nissan Leaf,BEV,6,9600
+Nissan Leaf,BEV,6,10000
+Nissan Leaf,BEV,6,12000
+Nissan Leaf,BEV,6,12000
+Nissan Leaf,BEV,6,12400
+Nissan Leaf,BEV,6,13000
+Nissan Leaf,BEV,6,13400
+Nissan Leaf,BEV,6,14000
+Nissan Leaf,BEV,6,14500
+Nissan Leaf,BEV,7,9500
+Nissan Leaf,BEV,7,10600
+Nissan Leaf,BEV,7,11000
+Nissan Leaf,BEV,7,11350
+Nissan Leaf,BEV,8,5200
+Nissan Leaf,BEV,8,6500
+Nissan Leaf,BEV,8,6500
+Nissan Leaf,BEV,8,6900
+Nissan Leaf,BEV,8,7000
+Nissan Leaf,BEV,8,9300
+Nissan Leaf,BEV,9,5700
+Nissan Leaf,BEV,9,5800
+Nissan Leaf,BEV,9,6400
+Nissan Leaf,BEV,10,4500
+Nissan Leaf,BEV,10,4500
+Nissan Leaf,BEV,10,5000
+Nissan Leaf,BEV,10,5200
+Nissan Leaf,BEV,10,5300
+Nissan Leaf,BEV,10,5300
+Nissan Leaf,BEV,10,5400
+Nissan Leaf,BEV,10,5400
+Nissan Leaf,BEV,10,5500
+Nissan Leaf,BEV,10,5500
+Nissan Leaf,BEV,10,5500
+Nissan Leaf,BEV,10,5500
+Nissan Leaf,BEV,10,5500
+Nissan Leaf,BEV,10,5600
+Nissan Leaf,BEV,10,5700
+Nissan Leaf,BEV,10,5700
+Nissan Leaf,BEV,10,5900
+Nissan Leaf,BEV,10,5950
+Nissan Leaf,BEV,10,6000
+Nissan Leaf,BEV,10,6200
+Nissan Leaf,BEV,10,6200
+Nissan Leaf,BEV,10,6250
+Nissan Leaf,BEV,10,6300
+Nissan Leaf,BEV,10,6300
+Nissan Leaf,BEV,10,6400
+Nissan Leaf,BEV,10,6400
+Nissan Leaf,BEV,10,6400
+Nissan Leaf,BEV,10,6500
+Nissan Leaf,BEV,10,6500
+Nissan Leaf,BEV,10,6500
+Nissan Leaf,BEV,10,6700
+Nissan Leaf,BEV,10,6750
+Nissan Leaf,BEV,10,7000
+Nissan Leaf,BEV,10,7000
+Nissan Leaf,BEV,10,7000
+Nissan Leaf,BEV,10,7000
+Nissan Leaf,BEV,10,7300
+Nissan Leaf,BEV,11,3650
+Nissan Leaf,BEV,11,4600
+Nissan Leaf,BEV,11,4600
+Nissan Leaf,BEV,11,4700
+Nissan Leaf,BEV,11,5100
+Nissan Leaf,BEV,11,6000
+Nissan Leaf,BEV,12,4700
+Nissan Leaf,BEV,12,5500
+Nissan Leaf,BEV,12,5800
+Nissan Leaf,BEV,12,5800
+Nissan Leaf,BEV,12,6000
+Nissan Leaf,BEV,12,6000
+Nissan Leaf,BEV,12,6200
+Nissan Leaf,BEV,12,6400
+Nissan Leaf,BEV,12,6400
+Nissan Leaf,BEV,12,6400
+Nissan Leaf,BEV,12,6500
+Nissan Leaf,BEV,12,6500
+Nissan Leaf,BEV,12,7900
+Tesla Model 3,BEV,1,24399
+Tesla Model 3,BEV,1,24399
+Tesla Model 3,BEV,1,24999
+Tesla Model 3,BEV,1,26800
+Tesla Model 3,BEV,1,27950
+Tesla Model 3,BEV,1,27950
+Tesla Model 3,BEV,2,15500
+Tesla Model 3,BEV,2,18200
+Tesla Model 3,BEV,2,18200
+Tesla Model 3,BEV,2,18500
+Tesla Model 3,BEV,2,18900
+Tesla Model 3,BEV,2,18900
+Tesla Model 3,BEV,2,18900
+Tesla Model 3,BEV,2,18900
+Tesla Model 3,BEV,2,18900
+Tesla Model 3,BEV,2,18900
+Tesla Model 3,BEV,2,19200
+Tesla Model 3,BEV,2,19200
+Tesla Model 3,BEV,2,19200
+Tesla Model 3,BEV,2,19300
+Tesla Model 3,BEV,2,19300
+Tesla Model 3,BEV,2,19300
+Tesla Model 3,BEV,2,19500
+Tesla Model 3,BEV,2,19500
+Tesla Model 3,BEV,2,19500
+Tesla Model 3,BEV,2,19500
+Tesla Model 3,BEV,2,19500
+Tesla Model 3,BEV,2,19800
+Tesla Model 3,BEV,2,19800
+Tesla Model 3,BEV,2,19800
+Tesla Model 3,BEV,2,19800
+Tesla Model 3,BEV,2,19800
+Tesla Model 3,BEV,2,19850
+Tesla Model 3,BEV,2,19850
+Tesla Model 3,BEV,2,19900
+Tesla Model 3,BEV,2,19900
+Tesla Model 3,BEV,2,19900
+Tesla Model 3,BEV,2,19900
+Tesla Model 3,BEV,2,20000
+Tesla Model 3,BEV,2,20000
+Tesla Model 3,BEV,2,20000
+Tesla Model 3,BEV,2,20000
+Tesla Model 3,BEV,2,20100
+Tesla Model 3,BEV,2,20200
+Tesla Model 3,BEV,2,20200
+Tesla Model 3,BEV,2,20250
+Tesla Model 3,BEV,2,20250
+Tesla Model 3,BEV,2,20300
+Tesla Model 3,BEV,2,20400
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20500
+Tesla Model 3,BEV,2,20900
+Tesla Model 3,BEV,2,21000
+Tesla Model 3,BEV,2,21000
+Tesla Model 3,BEV,2,21000
+Tesla Model 3,BEV,2,21000
+Tesla Model 3,BEV,2,22000
+Tesla Model 3,BEV,2,22000
+Tesla Model 3,BEV,2,23000
+Tesla Model 3,BEV,3,17600
+Tesla Model 3,BEV,3,17600
+Tesla Model 3,BEV,3,18000
+Tesla Model 3,BEV,3,18200
+Tesla Model 3,BEV,3,18200
+Tesla Model 3,BEV,3,18200
+Tesla Model 3,BEV,3,18200
+Tesla Model 3,BEV,3,18400
+Tesla Model 3,BEV,3,18500
+Tesla Model 3,BEV,3,18500
+Tesla Model 3,BEV,3,18500
+Tesla Model 3,BEV,3,18500
+Tesla Model 3,BEV,3,18500
+Tesla Model 3,BEV,3,18700
+Tesla Model 3,BEV,3,18900
+Tesla Model 3,BEV,3,18900
+Tesla Model 3,BEV,3,18900
+Tesla Model 3,BEV,3,18900
+Tesla Model 3,BEV,3,18900
+Tesla Model 3,BEV,3,19000
+Tesla Model 3,BEV,3,19300
+Tesla Model 3,BEV,3,19350
+Tesla Model 3,BEV,3,19500
+Tesla Model 3,BEV,3,19500
+Tesla Model 3,BEV,3,19750
+Tesla Model 3,BEV,3,19800
+Tesla Model 3,BEV,3,19900
+Tesla Model 3,BEV,3,19900
+Tesla Model 3,BEV,3,21500
+Tesla Model 3,BEV,3,22500
+Tesla Model 3,BEV,3,22500
+Tesla Model 3,BEV,4,14000
+Tesla Model 3,BEV,4,15000
+Tesla Model 3,BEV,4,16500
+Tesla Model 3,BEV,4,16500
+Tesla Model 3,BEV,4,16700
+Tesla Model 3,BEV,4,16700
+Tesla Model 3,BEV,4,16900
+Tesla Model 3,BEV,4,16900
+Tesla Model 3,BEV,4,17400
+Tesla Model 3,BEV,4,17500
+Tesla Model 3,BEV,4,17700
+Tesla Model 3,BEV,4,17700
+Tesla Model 3,BEV,4,17750
+Tesla Model 3,BEV,4,17850
+Tesla Model 3,BEV,4,17900
+Tesla Model 3,BEV,4,17900
+Tesla Model 3,BEV,4,18000
+Tesla Model 3,BEV,4,18000
+Tesla Model 3,BEV,4,18300
+Tesla Model 3,BEV,4,18500
+Tesla Model 3,BEV,4,18500
+Tesla Model 3,BEV,4,18500
+Tesla Model 3,BEV,4,18500
+Tesla Model 3,BEV,4,18600
+Tesla Model 3,BEV,4,18700
+Tesla Model 3,BEV,4,18700
+Tesla Model 3,BEV,4,18900
+Tesla Model 3,BEV,4,19000
+Tesla Model 3,BEV,4,19500
+Tesla Model 3,BEV,4,19500
+Tesla Model 3,BEV,5,16100
+Tesla Model 3,BEV,5,16100
+Tesla Model 3,BEV,5,16350
+Tesla Model 3,BEV,5,16500
+Tesla Model 3,BEV,5,16800
+Tesla Model 3,BEV,5,16900
+Tesla Model 3,BEV,5,16900
+Tesla Model 3,BEV,5,16900
+Tesla Model 3,BEV,5,17200
+Tesla Model 3,BEV,5,17200
+Tesla Model 3,BEV,5,17400
+Tesla Model 3,BEV,5,17400
+Tesla Model 3,BEV,5,17500
+Tesla Model 3,BEV,5,18000
+Tesla Model 3,BEV,5,18000
+Tesla Model 3,BEV,5,18650
+Tesla Model 3,BEV,5,20700
+Tesla Model 3,BEV,5,20700
+Tesla Model 3,BEV,5,21800
+Tesla Model 3,BEV,6,15200
+Tesla Model 3,BEV,6,15500
+Tesla Model 3,BEV,6,16000
+Tesla Model 3,BEV,6,16500
+Tesla Model 3,BEV,6,17000
+Tesla Model 3,BEV,6,17800
+Tesla Model 3,BEV,6,17800
+Tesla Model S,BEV,3,42500
+Tesla Model S,BEV,3,48800
+Tesla Model S,BEV,4,38500
+Tesla Model S,BEV,4,39900
+Tesla Model S,BEV,4,44999
+Tesla Model S,BEV,5,30000
+Tesla Model S,BEV,5,33000
+Tesla Model S,BEV,5,33000
+Tesla Model S,BEV,5,37500
+Tesla Model S,BEV,6,28000
+Tesla Model S,BEV,6,29900
+Tesla Model S,BEV,7,21750
+Tesla Model S,BEV,7,29400
+Tesla Model S,BEV,8,19950
+Tesla Model S,BEV,8,20500
+Tesla Model S,BEV,8,25900
+Tesla Model S,BEV,8,26500
+Tesla Model S,BEV,8,29000
+Tesla Model S,BEV,9,16500
+Tesla Model S,BEV,9,17000
+Tesla Model S,BEV,9,17000
+Tesla Model S,BEV,9,17000
+Tesla Model S,BEV,9,18000
+Tesla Model S,BEV,9,18500
+Tesla Model S,BEV,10,16000
+Tesla Model S,BEV,10,17000
+Tesla Model S,BEV,10,18900
+Tesla Model S,BEV,12,14000
+Tesla Model S,BEV,12,15900
+Tesla Model S,BEV,12,18900
+Tesla Model X,BEV,2,51500
+Tesla Model X,BEV,2,66000
+Tesla Model X,BEV,3,51900
+Tesla Model X,BEV,5,31500
+Tesla Model X,BEV,5,31500
+Tesla Model X,BEV,5,31500
+Tesla Model X,BEV,5,31500
+Tesla Model X,BEV,5,32000
+Tesla Model X,BEV,5,38500
+Tesla Model X,BEV,5,42000
+Tesla Model X,BEV,6,34000
+Tesla Model X,BEV,6,39000
+Tesla Model X,BEV,7,26000
+Tesla Model X,BEV,7,29000
+Tesla Model X,BEV,7,30000
+Tesla Model X,BEV,7,32000
+Tesla Model X,BEV,7,36500
+Tesla Model X,BEV,8,26900
+Tesla Model X,BEV,8,26900
+Tesla Model X,BEV,8,27000
+Tesla Model X,BEV,8,28000
+Tesla Model X,BEV,8,29500
+Tesla Model X,BEV,8,29900
+Tesla Model X,BEV,8,30750
+Tesla Model X,BEV,8,32900
+Tesla Model X,BEV,8,32900
+Tesla Model X,BEV,8,33900
+Tesla Model X,BEV,8,35500
+Tesla Model X,BEV,9,23750
+Tesla Model X,BEV,9,23750
+Tesla Model X,BEV,9,24000
+Tesla Model X,BEV,9,26000
+Volkswagen e-Golf,BEV,5,13500
+Volkswagen e-Golf,BEV,5,13600
+Volkswagen e-Golf,BEV,5,13800
+Volkswagen e-Golf,BEV,5,14000
+Volkswagen e-Golf,BEV,5,14000
+Volkswagen e-Golf,BEV,5,14500
+Volkswagen e-Golf,BEV,6,11750
+Volkswagen e-Golf,BEV,6,12000
+Volkswagen e-Golf,BEV,6,12500
+Volkswagen e-Golf,BEV,6,12500
+Volkswagen e-Golf,BEV,6,12700
+Volkswagen e-Golf,BEV,6,12700
+Volkswagen e-Golf,BEV,6,12750
+Volkswagen e-Golf,BEV,6,12800
+Volkswagen e-Golf,BEV,6,13000
+Volkswagen e-Golf,BEV,6,13000
+Volkswagen e-Golf,BEV,6,13200
+Volkswagen e-Golf,BEV,6,13500
+Volkswagen e-Golf,BEV,6,13500
+Volkswagen e-Golf,BEV,6,13750
+Volkswagen e-Golf,BEV,6,15000
+Volkswagen e-Golf,BEV,6,15000
+Volkswagen e-Golf,BEV,8,11000
+Volkswagen e-Golf,BEV,9,7250
+Volkswagen e-Golf,BEV,9,7800
+Volkswagen e-Golf,BEV,9,8300
+Volkswagen e-Golf,BEV,9,8500
+Volkswagen e-Golf,BEV,9,8700
+Volkswagen e-Golf,BEV,9,8750
+Volkswagen e-Golf,BEV,9,8800
+Volkswagen e-Golf,BEV,9,9000
+Volkswagen e-Golf,BEV,9,12000
+Volkswagen e-Golf,BEV,10,7500
+Volkswagen e-Golf,BEV,10,7500
+Volkswagen e-Golf,BEV,10,7650
+Volkswagen e-Golf,BEV,10,7700
+Volkswagen e-Golf,BEV,10,7900
+Volkswagen e-Golf,BEV,10,8100
+Volkswagen e-Golf,BEV,10,8400
+Volkswagen e-Golf,BEV,10,8500
+Volkswagen e-Golf,BEV,10,9000
+Volkswagen e-Golf,BEV,10,9000
+Volkswagen e-Golf,BEV,10,9000
+Volkswagen e-Golf,BEV,10,9100
+Volkswagen e-Golf,BEV,10,9500
+Ford Fusion Hybrid,HEV,5,15250
+Ford Fusion Hybrid,HEV,5,16100
+Ford Fusion Hybrid,HEV,5,18000
+Ford Fusion Hybrid,HEV,5,18500
+Ford Fusion Hybrid,HEV,5,18900
+Ford Fusion Hybrid,HEV,6,12200
+Ford Fusion Hybrid,HEV,6,13000
+Ford Fusion Hybrid,HEV,6,13500
+Ford Fusion Hybrid,HEV,6,13500
+Ford Fusion Hybrid,HEV,6,13700
+Ford Fusion Hybrid,HEV,6,14500
+Ford Fusion Hybrid,HEV,6,14900
+Ford Fusion Hybrid,HEV,6,16000
+Ford Fusion Hybrid,HEV,6,16500
+Ford Fusion Hybrid,HEV,6,16700
+Ford Fusion Hybrid,HEV,6,17700
+Ford Fusion Hybrid,HEV,6,18000
+Ford Fusion Hybrid,HEV,7,10700
+Ford Fusion Hybrid,HEV,7,11000
+Ford Fusion Hybrid,HEV,7,11400
+Ford Fusion Hybrid,HEV,7,11400
+Ford Fusion Hybrid,HEV,7,11500
+Ford Fusion Hybrid,HEV,7,11500
+Ford Fusion Hybrid,HEV,7,11700
+Ford Fusion Hybrid,HEV,7,11700
+Ford Fusion Hybrid,HEV,7,11850
+Ford Fusion Hybrid,HEV,7,11900
+Ford Fusion Hybrid,HEV,7,12300
+Ford Fusion Hybrid,HEV,7,12500
+Ford Fusion Hybrid,HEV,7,12800
+Ford Fusion Hybrid,HEV,7,13000
+Ford Fusion Hybrid,HEV,7,13000
+Ford Fusion Hybrid,HEV,7,13100
+Ford Fusion Hybrid,HEV,7,13250
+Ford Fusion Hybrid,HEV,7,13600
+Ford Fusion Hybrid,HEV,7,13800
+Ford Fusion Hybrid,HEV,7,14200
+Ford Fusion Hybrid,HEV,7,14500
+Ford Fusion Hybrid,HEV,7,15000
+Ford Fusion Hybrid,HEV,7,16250
+Ford Fusion Hybrid,HEV,7,16400
+Ford Fusion Hybrid,HEV,8,10300
+Ford Fusion Hybrid,HEV,8,10500
+Ford Fusion Hybrid,HEV,8,10800
+Ford Fusion Hybrid,HEV,8,11000
+Ford Fusion Hybrid,HEV,8,11200
+Ford Fusion Hybrid,HEV,8,11250
+Ford Fusion Hybrid,HEV,8,11400
+Ford Fusion Hybrid,HEV,8,11400
+Ford Fusion Hybrid,HEV,8,11500
+Ford Fusion Hybrid,HEV,8,11500
+Ford Fusion Hybrid,HEV,8,11500
+Ford Fusion Hybrid,HEV,8,11500
+Ford Fusion Hybrid,HEV,8,11800
+Ford Fusion Hybrid,HEV,8,11900
+Ford Fusion Hybrid,HEV,8,12000
+Ford Fusion Hybrid,HEV,8,12000
+Ford Fusion Hybrid,HEV,8,12000
+Ford Fusion Hybrid,HEV,8,12300
+Ford Fusion Hybrid,HEV,8,12300
+Ford Fusion Hybrid,HEV,8,12300
+Ford Fusion Hybrid,HEV,8,12450
+Ford Fusion Hybrid,HEV,8,12500
+Ford Fusion Hybrid,HEV,8,12500
+Ford Fusion Hybrid,HEV,8,12600
+Ford Fusion Hybrid,HEV,8,12750
+Ford Fusion Hybrid,HEV,8,12900
+Ford Fusion Hybrid,HEV,8,12900
+Ford Fusion Hybrid,HEV,8,13000
+Ford Fusion Hybrid,HEV,8,13000
+Ford Fusion Hybrid,HEV,8,13000
+Ford Fusion Hybrid,HEV,8,13000
+Ford Fusion Hybrid,HEV,8,13000
+Ford Fusion Hybrid,HEV,8,13250
+Ford Fusion Hybrid,HEV,8,13500
+Ford Fusion Hybrid,HEV,8,13500
+Ford Fusion Hybrid,HEV,8,13500
+Ford Fusion Hybrid,HEV,8,13650
+Ford Fusion Hybrid,HEV,8,13800
+Ford Fusion Hybrid,HEV,8,14000
+Ford Fusion Hybrid,HEV,8,14500
+Ford Fusion Hybrid,HEV,8,15000
+Ford Fusion Hybrid,HEV,8,15500
+Ford Fusion Hybrid,HEV,8,15700
+Ford Fusion Hybrid,HEV,8,15800
+Ford Fusion Hybrid,HEV,8,15900
+Ford Fusion Hybrid,HEV,9,10500
+Ford Fusion Hybrid,HEV,9,13000
+Ford Fusion Hybrid,HEV,9,13200
+Ford Fusion Hybrid,HEV,10,9800
+Ford Fusion Hybrid,HEV,10,10200
+Ford Fusion Hybrid,HEV,10,10350
+Ford Fusion Hybrid,HEV,10,10500
+Ford Fusion Hybrid,HEV,10,11500
+Ford Fusion Hybrid,HEV,10,11500
+Ford Fusion Hybrid,HEV,10,12800
+Ford Fusion Hybrid,HEV,11,8800
+Ford Fusion Hybrid,HEV,11,9000
+Ford Fusion Hybrid,HEV,11,9250
+Ford Fusion Hybrid,HEV,11,9500
+Ford Fusion Hybrid,HEV,11,9700
+Ford Fusion Hybrid,HEV,11,10000
+Ford Fusion Hybrid,HEV,11,10250
+Ford Fusion Hybrid,HEV,11,10400
+Ford Fusion Hybrid,HEV,11,10500
+Ford Fusion Hybrid,HEV,11,10500
+Ford Fusion Hybrid,HEV,11,10700
+Ford Fusion Hybrid,HEV,11,11000
+Ford Fusion Hybrid,HEV,11,11250
+Ford Fusion Hybrid,HEV,11,11750
+Ford Fusion Hybrid,HEV,11,11750
+Ford Fusion Hybrid,HEV,11,12200
+Ford Fusion Hybrid,HEV,11,12200
+Ford Fusion Hybrid,HEV,11,12300
+Ford Fusion Hybrid,HEV,11,12800
+Ford Fusion Hybrid,HEV,11,12800
+Ford Fusion Hybrid,HEV,12,8800
+Ford Fusion Hybrid,HEV,12,9500
+Ford Fusion Hybrid,HEV,12,9500
+Ford Fusion Hybrid,HEV,12,9500
+Ford Fusion Hybrid,HEV,12,9750
+Ford Fusion Hybrid,HEV,12,9800
+Ford Fusion Hybrid,HEV,12,9800
+Ford Fusion Hybrid,HEV,12,10250
+Ford Fusion Hybrid,HEV,12,10500
+Ford Fusion Hybrid,HEV,12,10500
+Ford Fusion Hybrid,HEV,12,10900
+Ford Fusion Hybrid,HEV,12,11650
+Ford Fusion Hybrid,HEV,12,11800
+Ford Fusion Hybrid,HEV,12,11800
+Ford Fusion Hybrid,HEV,13,9500
+Ford Fusion Hybrid,HEV,13,9700
+Ford Fusion Hybrid,HEV,13,10100
+Ford Fusion Hybrid,HEV,13,10400
+Ford Fusion Hybrid,HEV,14,8200
+Ford Fusion Hybrid,HEV,14,10000
+Ford Fusion Hybrid,HEV,14,10500
+Ford Fusion Hybrid,HEV,15,8000
+Ford Fusion Hybrid,HEV,15,8400
+Ford Fusion Hybrid,HEV,15,8500
+Ford Fusion Hybrid,HEV,15,8900
+Ford Fusion Hybrid,HEV,15,9300
+Ford Fusion Hybrid,HEV,15,10800
+Ford Fusion Hybrid,HEV,15,10800
+Hyundai Sonata Hybrid,HEV,3,18500
+Hyundai Sonata Hybrid,HEV,3,23800
+Hyundai Sonata Hybrid,HEV,4,17250
+Hyundai Sonata Hybrid,HEV,4,18750
+Hyundai Sonata Hybrid,HEV,4,20200
+Hyundai Sonata Hybrid,HEV,4,20750
+Hyundai Sonata Hybrid,HEV,4,21750
+Hyundai Sonata Hybrid,HEV,5,16200
+Hyundai Sonata Hybrid,HEV,5,17200
+Hyundai Sonata Hybrid,HEV,5,18900
+Hyundai Sonata Hybrid,HEV,5,19000
+Hyundai Sonata Hybrid,HEV,5,20000
+Hyundai Sonata Hybrid,HEV,5,22750
+Hyundai Sonata Hybrid,HEV,6,8000
+Hyundai Sonata Hybrid,HEV,6,14450
+Hyundai Sonata Hybrid,HEV,6,16000
+Hyundai Sonata Hybrid,HEV,6,16450
+Hyundai Sonata Hybrid,HEV,6,17500
+Hyundai Sonata Hybrid,HEV,6,18400
+Hyundai Sonata Hybrid,HEV,7,12900
+Hyundai Sonata Hybrid,HEV,7,13500
+Hyundai Sonata Hybrid,HEV,7,13800
+Hyundai Sonata Hybrid,HEV,7,13900
+Hyundai Sonata Hybrid,HEV,7,14500
+Hyundai Sonata Hybrid,HEV,7,15800
+Hyundai Sonata Hybrid,HEV,7,15800
+Hyundai Sonata Hybrid,HEV,7,15950
+Hyundai Sonata Hybrid,HEV,7,16000
+Hyundai Sonata Hybrid,HEV,7,16250
+Hyundai Sonata Hybrid,HEV,7,16500
+Hyundai Sonata Hybrid,HEV,7,16600
+Hyundai Sonata Hybrid,HEV,7,16700
+Hyundai Sonata Hybrid,HEV,7,17500
+Hyundai Sonata Hybrid,HEV,7,18900
+Hyundai Sonata Hybrid,HEV,8,8500
+Hyundai Sonata Hybrid,HEV,8,11500
+Hyundai Sonata Hybrid,HEV,8,12400
+Hyundai Sonata Hybrid,HEV,8,12500
+Hyundai Sonata Hybrid,HEV,8,12500
+Hyundai Sonata Hybrid,HEV,8,12500
+Hyundai Sonata Hybrid,HEV,8,13300
+Hyundai Sonata Hybrid,HEV,8,13300
+Hyundai Sonata Hybrid,HEV,9,9300
+Hyundai Sonata Hybrid,HEV,9,9400
+Hyundai Sonata Hybrid,HEV,9,9500
+Hyundai Sonata Hybrid,HEV,9,9500
+Hyundai Sonata Hybrid,HEV,9,9999
+Hyundai Sonata Hybrid,HEV,9,10500
+Hyundai Sonata Hybrid,HEV,9,10800
+Hyundai Sonata Hybrid,HEV,9,10800
+Hyundai Sonata Hybrid,HEV,9,11000
+Hyundai Sonata Hybrid,HEV,9,11250
+Hyundai Sonata Hybrid,HEV,9,11250
+Hyundai Sonata Hybrid,HEV,9,11500
+Hyundai Sonata Hybrid,HEV,9,11600
+Hyundai Sonata Hybrid,HEV,9,11800
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12000
+Hyundai Sonata Hybrid,HEV,9,12500
+Hyundai Sonata Hybrid,HEV,9,14500
+Hyundai Sonata Hybrid,HEV,10,7800
+Hyundai Sonata Hybrid,HEV,10,7800
+Hyundai Sonata Hybrid,HEV,10,8400
+Hyundai Sonata Hybrid,HEV,10,8500
+Hyundai Sonata Hybrid,HEV,10,8500
+Hyundai Sonata Hybrid,HEV,10,8700
+Hyundai Sonata Hybrid,HEV,10,9000
+Hyundai Sonata Hybrid,HEV,10,9200
+Hyundai Sonata Hybrid,HEV,10,9400
+Hyundai Sonata Hybrid,HEV,10,10000
+Hyundai Sonata Hybrid,HEV,10,10500
+Hyundai Sonata Hybrid,HEV,10,10500
+Hyundai Sonata Hybrid,HEV,10,10500
+Hyundai Sonata Hybrid,HEV,10,11500
+Hyundai Sonata Hybrid,HEV,10,11500
+Hyundai Sonata Hybrid,HEV,10,11750
+Hyundai Sonata Hybrid,HEV,10,12000
+Hyundai Sonata Hybrid,HEV,10,12500
+Hyundai Sonata Hybrid,HEV,11,7700
+Hyundai Sonata Hybrid,HEV,11,7700
+Hyundai Sonata Hybrid,HEV,11,8000
+Hyundai Sonata Hybrid,HEV,11,8000
+Hyundai Sonata Hybrid,HEV,11,8500
+Hyundai Sonata Hybrid,HEV,11,8750
+Hyundai Sonata Hybrid,HEV,11,9100
+Hyundai Sonata Hybrid,HEV,11,9500
+Hyundai Sonata Hybrid,HEV,11,9850
+Hyundai Sonata Hybrid,HEV,11,10000
+Hyundai Sonata Hybrid,HEV,11,10400
+Hyundai Sonata Hybrid,HEV,11,10500
+Hyundai Sonata Hybrid,HEV,11,11000
+Hyundai Sonata Hybrid,HEV,11,11200
+Hyundai Sonata Hybrid,HEV,12,2300
+Hyundai Sonata Hybrid,HEV,12,5600
+Hyundai Sonata Hybrid,HEV,12,6950
+Hyundai Sonata Hybrid,HEV,12,7500
+Hyundai Sonata Hybrid,HEV,12,7900
+Hyundai Sonata Hybrid,HEV,12,8000
+Hyundai Sonata Hybrid,HEV,12,8200
+Hyundai Sonata Hybrid,HEV,12,8200
+Hyundai Sonata Hybrid,HEV,12,8500
+Hyundai Sonata Hybrid,HEV,12,8750
+Hyundai Sonata Hybrid,HEV,12,9500
+Hyundai Sonata Hybrid,HEV,12,9500
+Hyundai Sonata Hybrid,HEV,12,9700
+Hyundai Sonata Hybrid,HEV,12,9700
+Hyundai Sonata Hybrid,HEV,12,9800
+Hyundai Sonata Hybrid,HEV,13,1500
+Hyundai Sonata Hybrid,HEV,13,2200
+Hyundai Sonata Hybrid,HEV,13,6300
+Hyundai Sonata Hybrid,HEV,13,6400
+Hyundai Sonata Hybrid,HEV,13,6500
+Hyundai Sonata Hybrid,HEV,13,6700
+Hyundai Sonata Hybrid,HEV,13,7000
+Hyundai Sonata Hybrid,HEV,13,7000
+Hyundai Sonata Hybrid,HEV,13,7000
+Hyundai Sonata Hybrid,HEV,13,7000
+Hyundai Sonata Hybrid,HEV,13,7200
+Hyundai Sonata Hybrid,HEV,13,7200
+Hyundai Sonata Hybrid,HEV,13,7300
+Hyundai Sonata Hybrid,HEV,13,7400
+Hyundai Sonata Hybrid,HEV,13,7500
+Hyundai Sonata Hybrid,HEV,13,7500
+Hyundai Sonata Hybrid,HEV,13,7500
+Hyundai Sonata Hybrid,HEV,13,7700
+Hyundai Sonata Hybrid,HEV,13,7750
+Hyundai Sonata Hybrid,HEV,13,8000
+Hyundai Sonata Hybrid,HEV,13,8000
+Hyundai Sonata Hybrid,HEV,13,8300
+Hyundai Sonata Hybrid,HEV,13,8300
+Hyundai Sonata Hybrid,HEV,13,8400
+Hyundai Sonata Hybrid,HEV,13,8400
+Hyundai Sonata Hybrid,HEV,13,8500
+Hyundai Sonata Hybrid,HEV,13,8500
+Hyundai Sonata Hybrid,HEV,13,8500
+Hyundai Sonata Hybrid,HEV,13,8500
+Hyundai Sonata Hybrid,HEV,13,8600
+Hyundai Sonata Hybrid,HEV,13,8700
+Hyundai Sonata Hybrid,HEV,13,8900
+Hyundai Sonata Hybrid,HEV,13,9000
+Hyundai Sonata Hybrid,HEV,13,9000
+Hyundai Sonata Hybrid,HEV,13,9000
+Hyundai Sonata Hybrid,HEV,13,9500
+Hyundai Sonata Hybrid,HEV,13,9999
+Hyundai Sonata Hybrid,HEV,13,10500
+Hyundai Sonata Hybrid,HEV,14,6000
+Hyundai Sonata Hybrid,HEV,14,6200
+Hyundai Sonata Hybrid,HEV,14,6500
+Hyundai Sonata Hybrid,HEV,14,6900
+Hyundai Sonata Hybrid,HEV,14,7000
+Hyundai Sonata Hybrid,HEV,14,7000
+Hyundai Sonata Hybrid,HEV,14,7500
+Hyundai Sonata Hybrid,HEV,14,8500
+Hyundai Sonata Hybrid,HEV,14,8500
+Hyundai Sonata Hybrid,HEV,14,8600
+Toyota Prius,HEV,1,18800
+Toyota Prius,HEV,2,20200
+Toyota Prius,HEV,3,12900
+Toyota Prius,HEV,3,14300
+Toyota Prius,HEV,3,15500
+Toyota Prius,HEV,3,15800
+Toyota Prius,HEV,3,16000
+Toyota Prius,HEV,3,16750
+Toyota Prius,HEV,4,14300
+Toyota Prius,HEV,4,14500
+Toyota Prius,HEV,4,15800
+Toyota Prius,HEV,4,16200
+Toyota Prius,HEV,5,12700
+Toyota Prius,HEV,5,14100
+Toyota Prius,HEV,5,14300
+Toyota Prius,HEV,5,15000
+Toyota Prius,HEV,5,15500
+Toyota Prius,HEV,6,12000
+Toyota Prius,HEV,6,15200
+Toyota Prius,HEV,6,15800
+Toyota Prius,HEV,7,11000
+Toyota Prius,HEV,7,11200
+Toyota Prius,HEV,7,11800
+Toyota Prius,HEV,7,12250
+Toyota Prius,HEV,7,12900
+Toyota Prius,HEV,7,13000
+Toyota Prius,HEV,7,13750
+Toyota Prius,HEV,7,13800
+Toyota Prius,HEV,7,15200
+Toyota Prius,HEV,7,15900
+Toyota Prius,HEV,8,9000
+Toyota Prius,HEV,8,9300
+Toyota Prius,HEV,8,10900
+Toyota Prius,HEV,8,11500
+Toyota Prius,HEV,8,12000
+Toyota Prius,HEV,8,12250
+Toyota Prius,HEV,8,12400
+Toyota Prius,HEV,8,12500
+Toyota Prius,HEV,8,12700
+Toyota Prius,HEV,8,12800
+Toyota Prius,HEV,8,12850
+Toyota Prius,HEV,8,12900
+Toyota Prius,HEV,8,12900
+Toyota Prius,HEV,8,13000
+Toyota Prius,HEV,8,13200
+Toyota Prius,HEV,8,13500
+Toyota Prius,HEV,8,14000
+Toyota Prius,HEV,8,14250
+Toyota Prius,HEV,9,9800
+Toyota Prius,HEV,9,10500
+Toyota Prius,HEV,9,11199
+Toyota Prius,HEV,9,11800
+Toyota Prius,HEV,9,12200
+Toyota Prius,HEV,9,13000
+Toyota Prius,HEV,10,8000
+Toyota Prius,HEV,10,8500
+Toyota Prius,HEV,10,8800
+Toyota Prius,HEV,10,9000
+Toyota Prius,HEV,10,9100
+Toyota Prius,HEV,10,9200
+Toyota Prius,HEV,10,9500
+Toyota Prius,HEV,10,9600
+Toyota Prius,HEV,10,9650
+Toyota Prius,HEV,10,9700
+Toyota Prius,HEV,10,10350
+Toyota Prius,HEV,10,10600
+Toyota Prius,HEV,10,10700
+Toyota Prius,HEV,10,11000
+Toyota Prius,HEV,10,11300
+Toyota Prius,HEV,11,8500
+Toyota Prius,HEV,11,8500
+Toyota Prius,HEV,11,9000
+Toyota Prius,HEV,11,9200
+Toyota Prius,HEV,11,9799
+Toyota Prius,HEV,11,10100
+Toyota Prius,HEV,11,10600
+Toyota Prius,HEV,11,11000
+Toyota Prius,HEV,12,6900
+Toyota Prius,HEV,12,7750
+Toyota Prius,HEV,12,8250
+Toyota Prius,HEV,12,8500
+Toyota Prius,HEV,12,8500
+Toyota Prius,HEV,12,8800
+Toyota Prius,HEV,12,8800
+Toyota Prius,HEV,12,8900
+Toyota Prius,HEV,12,9000
+Toyota Prius,HEV,12,9200
+Toyota Prius,HEV,12,9300
+Toyota Prius,HEV,12,9400
+Toyota Prius,HEV,12,9500
+Toyota Prius,HEV,12,9600
+Toyota Prius,HEV,12,9700
+Toyota Prius,HEV,12,9800
+Toyota Prius,HEV,12,9800
+Toyota Prius,HEV,12,9900
+Toyota Prius,HEV,12,9900
+Toyota Prius,HEV,12,10000
+Toyota Prius,HEV,12,10500
+Toyota Prius,HEV,12,10600
+Toyota Prius,HEV,12,11300
+Toyota Prius,HEV,13,7750
+Toyota Prius,HEV,13,7750
+Toyota Prius,HEV,13,8200
+Toyota Prius,HEV,13,8400
+Toyota Prius,HEV,13,8500
+Toyota Prius,HEV,13,8700
+Toyota Prius,HEV,13,8750
+Toyota Prius,HEV,13,8800
+Toyota Prius,HEV,13,8900
+Toyota Prius,HEV,13,9300
+Toyota Prius,HEV,13,9500
+Toyota Prius,HEV,13,9600
+Toyota Prius,HEV,13,9700
+Toyota Prius,HEV,13,9800
+Toyota Prius,HEV,13,9900
+Toyota Prius,HEV,13,10000
+Toyota Prius,HEV,13,10400
+Toyota Prius,HEV,13,10500
+Toyota Prius,HEV,14,6700
+Toyota Prius,HEV,14,6750
+Toyota Prius,HEV,14,7500
+Toyota Prius,HEV,14,7700
+Toyota Prius,HEV,14,7900
+Toyota Prius,HEV,14,8000
+Toyota Prius,HEV,14,8100
+Toyota Prius,HEV,14,8500
+Toyota Prius,HEV,14,8500
+Toyota Prius,HEV,14,9000
+Toyota Prius,HEV,14,10000
+Toyota Prius,HEV,14,10000
+Toyota Prius,HEV,15,7500
+Toyota Prius,HEV,15,7700
+Toyota Prius,HEV,15,7750
+Toyota Prius,HEV,15,7900
+Toyota Prius,HEV,15,7900
+Toyota Prius,HEV,15,8000
+Toyota Prius,HEV,15,8300
+Toyota Prius,HEV,15,8500
+Toyota Prius,HEV,15,8500
+Toyota Prius,HEV,15,8700
+Toyota Prius,HEV,15,8750
+Toyota Prius,HEV,15,8800
+Toyota Prius,HEV,15,8800
+Toyota Prius,HEV,15,8900
+Toyota Prius,HEV,15,9000
+Toyota Prius,HEV,15,9200
+Toyota Prius,HEV,15,9250
+Toyota Prius,HEV,15,9300
+Toyota Prius,HEV,15,9300
+Toyota Prius,HEV,15,9400
+Toyota Prius,HEV,15,9500
+Toyota Prius,HEV,15,9600
+Toyota Prius,HEV,15,9700
+Toyota Prius,HEV,15,9700
+Toyota Prius,HEV,15,9800
+Toyota Prius,HEV,15,9800
+Toyota Prius,HEV,15,9900
+Toyota Prius,HEV,15,9900
+Toyota Prius,HEV,15,10000
+Toyota Prius,HEV,15,10500
+Toyota Prius,HEV,16,5300
+Toyota Prius,HEV,16,5900
+Toyota Prius,HEV,16,6200
+Toyota Prius,HEV,16,6350
+Toyota Prius,HEV,16,6500
+Toyota Prius,HEV,16,6600
+Toyota Prius,HEV,16,6700
+Toyota Prius,HEV,16,6800
+Toyota Prius,HEV,16,6900
+Toyota Prius,HEV,16,7000
+Toyota Prius,HEV,16,7300
+Toyota Prius,HEV,16,7400
+Toyota Prius,HEV,16,7500
+Toyota Prius,HEV,17,5200
+Toyota Prius,HEV,17,5400
+Toyota Prius,HEV,17,5640
+Toyota Prius,HEV,17,6500
+Toyota Prius,HEV,17,6600
+Toyota Prius,HEV,17,7100
+Toyota Prius,HEV,17,7300
+Toyota Prius,HEV,18,4500
+Toyota Prius,HEV,18,5000
+Toyota Prius,HEV,20,4900
+Toyota Prius,HEV,20,4900
+Toyota Prius,HEV,20,5600
+Toyota Prius,HEV,20,5800
+Toyota Prius,HEV,20,5900
+Toyota Prius,HEV,20,6800
+Toyota Prius,HEV,21,5000
+Honda Civic,ICE,2,23000
+Honda Civic,ICE,4,15000
+Honda Civic,ICE,5,13500
+Honda Civic,ICE,5,16500
+Honda Civic,ICE,6,13750
+Honda Civic,ICE,6,13900
+Honda Civic,ICE,6,14300
+Honda Civic,ICE,6,14700
+Honda Civic,ICE,7,15000
+Honda Civic,ICE,7,16500
+Honda Civic,ICE,8,11500
+Honda Civic,ICE,8,11750
+Honda Civic,ICE,9,13500
+Honda Civic,ICE,9,14200
+Honda Civic,ICE,9,17200
+Honda Civic,ICE,13,4591
+Honda Civic,ICE,13,8000
+Honda Civic,ICE,13,9200
+Honda Civic,ICE,16,8000
+Honda Civic,ICE,17,6250
+Honda Civic,ICE,17,6500
+Honda Civic,ICE,17,6500
+Honda Civic,ICE,17,6900
+Honda Civic,ICE,17,6950
+Honda Civic,ICE,17,7400
+Honda Civic,ICE,17,8500
+Honda Civic,ICE,18,6100
+Honda Civic,ICE,18,6300
+Honda Civic,ICE,18,6500
+Honda Civic,ICE,18,6800
+Honda Civic,ICE,18,7000
+Honda Civic,ICE,18,7000
+Honda Civic,ICE,18,7200
+Honda Civic,ICE,18,7200
+Honda Civic,ICE,19,4100
+Honda Civic,ICE,19,4100
+Honda Civic,ICE,19,5700
+Honda Civic,ICE,19,5800
+Honda Civic,ICE,19,5800
+Honda Civic,ICE,19,5800
+Honda Civic,ICE,19,6200
+Honda Civic,ICE,19,6200
+Honda Civic,ICE,19,6300
+Honda Civic,ICE,19,6400
+Honda Civic,ICE,19,6400
+Honda Civic,ICE,19,6400
+Honda Civic,ICE,19,6500
+Honda Civic,ICE,19,6500
+Honda Civic,ICE,19,6600
+Honda Civic,ICE,19,6900
+Honda Civic,ICE,19,7000
+Honda Civic,ICE,19,7000
+Honda Civic,ICE,19,7500
+Honda Civic,ICE,20,1900
+Honda Civic,ICE,20,4200
+Honda Civic,ICE,20,5300
+Honda Civic,ICE,20,6500
+Honda Civic,ICE,21,2800
+Honda Civic,ICE,21,3900
+Honda Civic,ICE,21,4000
+Honda Civic,ICE,21,4300
+Honda Civic,ICE,21,4400
+Honda Civic,ICE,21,4500
+Honda Civic,ICE,21,4600
+Honda Civic,ICE,21,4900
+Honda Civic,ICE,21,5000
+Honda Civic,ICE,21,5100
+Honda Civic,ICE,21,5300
+Honda Civic,ICE,21,5500
+Honda Civic,ICE,22,3200
+Honda Civic,ICE,22,3400
+Honda Civic,ICE,22,3800
+Honda Civic,ICE,22,3800
+Honda Civic,ICE,22,4000
+Honda Civic,ICE,22,4000
+Honda Civic,ICE,22,4200
+Honda Civic,ICE,22,4400
+Honda Civic,ICE,22,4500
+Honda Civic,ICE,22,4600
+Honda Civic,ICE,22,4700
+Honda Civic,ICE,22,5000
+Honda Civic,ICE,22,5250
+Honda Civic,ICE,22,5500
+Honda Civic,ICE,22,5500
+Honda Civic,ICE,22,6000
+Honda Civic,ICE,23,3800
+Honda Civic,ICE,23,3900
+Honda Civic,ICE,23,4000
+Honda Civic,ICE,23,4350
+Honda Civic,ICE,23,4500
+Honda Civic,ICE,23,4500
+Honda Civic,ICE,23,5000
+Honda Civic,ICE,24,2500
+Honda Civic,ICE,24,3100
+Honda Civic,ICE,24,3800
+Honda Civic,ICE,24,4150
+Honda Civic,ICE,24,4500
+Honda Civic,ICE,25,1000
+Honda Civic,ICE,25,3250
+Honda Civic,ICE,25,4350
+Honda Civic,ICE,25,5000
+Honda Civic,ICE,26,2400
+Honda Civic,ICE,26,2600
+Honda Civic,ICE,26,2750
+Honda Civic,ICE,26,2800
+Honda Civic,ICE,26,3100
+Honda Civic,ICE,26,3300
+Honda Civic,ICE,26,3400
+Honda Civic,ICE,26,3600
+Honda Civic,ICE,26,3900
+Honda Civic,ICE,26,4000
+Honda Civic,ICE,26,4000
+Honda Civic,ICE,26,4000
+Honda Civic,ICE,26,5000
+Honda Civic,ICE,27,2500
+Honda Civic,ICE,27,2700
+Honda Civic,ICE,27,2900
+Honda Civic,ICE,27,3500
+Honda Civic,ICE,27,3700
+Honda Civic,ICE,27,3800
+Honda Civic,ICE,27,3900
+Honda Civic,ICE,27,4000
+Honda Civic,ICE,27,4000
+Honda Civic,ICE,27,4100
+Honda Civic,ICE,27,4300
+Honda Civic,ICE,27,5000
+Honda Civic,ICE,28,1250
+Honda Civic,ICE,28,2600
+Honda Civic,ICE,28,2850
+Honda Civic,ICE,28,3000
+Honda Civic,ICE,28,3300
+Honda Civic,ICE,28,3500
+Honda Civic,ICE,28,3850
+Honda Civic,ICE,28,4300
+Honda Civic,ICE,29,3000
+Honda Civic,ICE,29,3300
+Honda Civic,ICE,29,3700
+Honda Civic,ICE,29,3800
+Honda Civic,ICE,31,1800
+Honda Civic,ICE,31,2750
+Honda Civic,ICE,32,1400
+Honda Civic,ICE,32,2200
+Honda Civic,ICE,32,2250
+Honda Civic,ICE,32,2300
+Honda Civic,ICE,32,2600
+Honda Civic,ICE,35,1800
+Honda Civic,ICE,36,2000
+Honda Civic,ICE,37,1000
+Hyundai Avante (Elantra),ICE,5,10600
+Hyundai Avante (Elantra),ICE,5,10900
+Hyundai Avante (Elantra),ICE,7,9500
+Hyundai Avante (Elantra),ICE,7,10350
+Hyundai Avante (Elantra),ICE,7,10500
+Hyundai Avante (Elantra),ICE,7,10800
+Hyundai Avante (Elantra),ICE,7,10800
+Hyundai Avante (Elantra),ICE,7,11000
+Hyundai Avante (Elantra),ICE,7,11000
+Hyundai Avante (Elantra),ICE,7,11200
+Hyundai Avante (Elantra),ICE,7,11400
+Hyundai Avante (Elantra),ICE,8,9700
+Hyundai Avante (Elantra),ICE,8,10000
+Hyundai Avante (Elantra),ICE,8,10200
+Hyundai Avante (Elantra),ICE,8,10300
+Hyundai Avante (Elantra),ICE,8,10300
+Hyundai Avante (Elantra),ICE,8,10500
+Hyundai Avante (Elantra),ICE,8,10500
+Hyundai Avante (Elantra),ICE,8,11000
+Hyundai Avante (Elantra),ICE,8,11250
+Hyundai Avante (Elantra),ICE,8,11500
+Hyundai Avante (Elantra),ICE,9,5000
+Hyundai Avante (Elantra),ICE,9,8900
+Hyundai Avante (Elantra),ICE,9,9000
+Hyundai Avante (Elantra),ICE,9,9200
+Hyundai Avante (Elantra),ICE,9,9500
+Hyundai Avante (Elantra),ICE,9,9600
+Hyundai Avante (Elantra),ICE,9,9800
+Hyundai Avante (Elantra),ICE,9,10000
+Hyundai Avante (Elantra),ICE,9,10400
+Hyundai Avante (Elantra),ICE,9,10500
+Hyundai Avante (Elantra),ICE,9,10550
+Hyundai Avante (Elantra),ICE,9,11000
+Hyundai Avante (Elantra),ICE,9,11000
+Hyundai Avante (Elantra),ICE,9,11000
+Hyundai Avante (Elantra),ICE,10,7700
+Hyundai Avante (Elantra),ICE,10,7800
+Hyundai Avante (Elantra),ICE,10,10500
+Hyundai Avante (Elantra),ICE,11,4000
+Hyundai Avante (Elantra),ICE,11,6800
+Hyundai Avante (Elantra),ICE,11,7300
+Hyundai Avante (Elantra),ICE,11,7400
+Hyundai Avante (Elantra),ICE,11,7400
+Hyundai Avante (Elantra),ICE,11,7500
+Hyundai Avante (Elantra),ICE,11,8000
+Hyundai Avante (Elantra),ICE,11,8300
+Hyundai Avante (Elantra),ICE,11,8500
+Hyundai Avante (Elantra),ICE,11,8900
+Hyundai Avante (Elantra),ICE,12,6300
+Hyundai Avante (Elantra),ICE,12,6500
+Hyundai Avante (Elantra),ICE,12,7500
+Hyundai Avante (Elantra),ICE,12,8000
+Hyundai Avante (Elantra),ICE,12,8900
+Hyundai Avante (Elantra),ICE,13,7600
+Hyundai Avante (Elantra),ICE,13,7700
+Hyundai Avante (Elantra),ICE,13,7750
+Hyundai Avante (Elantra),ICE,13,7750
+Hyundai Avante (Elantra),ICE,13,7800
+Hyundai Avante (Elantra),ICE,13,8000
+Hyundai Avante (Elantra),ICE,13,8000
+Hyundai Avante (Elantra),ICE,13,8000
+Hyundai Avante (Elantra),ICE,13,8100
+Hyundai Avante (Elantra),ICE,13,8300
+Hyundai Avante (Elantra),ICE,13,8500
+Hyundai Avante (Elantra),ICE,14,5500
+Hyundai Avante (Elantra),ICE,14,5800
+Hyundai Avante (Elantra),ICE,14,5900
+Hyundai Avante (Elantra),ICE,14,6200
+Hyundai Avante (Elantra),ICE,14,6500
+Hyundai Avante (Elantra),ICE,14,6500
+Hyundai Avante (Elantra),ICE,14,6500
+Hyundai Avante (Elantra),ICE,14,6800
+Hyundai Avante (Elantra),ICE,14,7000
+Hyundai Avante (Elantra),ICE,14,7000
+Hyundai Avante (Elantra),ICE,14,7250
+Hyundai Avante (Elantra),ICE,14,7400
+Hyundai Avante (Elantra),ICE,14,7700
+Hyundai Avante (Elantra),ICE,14,7800
+Hyundai Avante (Elantra),ICE,14,7850
+Hyundai Avante (Elantra),ICE,14,8000
+Hyundai Avante (Elantra),ICE,14,8200
+Hyundai Avante (Elantra),ICE,14,8200
+Hyundai Avante (Elantra),ICE,14,8250
+Hyundai Avante (Elantra),ICE,14,8300
+Hyundai Avante (Elantra),ICE,15,4400
+Hyundai Avante (Elantra),ICE,15,5000
+Hyundai Avante (Elantra),ICE,15,5900
+Hyundai Avante (Elantra),ICE,15,6400
+Hyundai Avante (Elantra),ICE,15,6500
+Hyundai Avante (Elantra),ICE,15,6600
+Hyundai Avante (Elantra),ICE,15,6700
+Hyundai Avante (Elantra),ICE,15,7000
+Hyundai Avante (Elantra),ICE,15,7500
+Hyundai Avante (Elantra),ICE,15,7700
+Hyundai Avante (Elantra),ICE,15,8000
+Hyundai Avante (Elantra),ICE,16,5500
+Hyundai Avante (Elantra),ICE,16,6700
+Hyundai Avante (Elantra),ICE,16,6900
+Hyundai Avante (Elantra),ICE,16,7200
+Hyundai Avante (Elantra),ICE,17,5600
+Hyundai Avante (Elantra),ICE,17,5700
+Hyundai Avante (Elantra),ICE,17,5700
+Hyundai Avante (Elantra),ICE,17,5800
+Hyundai Avante (Elantra),ICE,17,6000
+Hyundai Avante (Elantra),ICE,17,6000
+Hyundai Avante (Elantra),ICE,17,6100
+Hyundai Avante (Elantra),ICE,17,6500
+Hyundai Avante (Elantra),ICE,18,4750
+Hyundai Avante (Elantra),ICE,18,5300
+Hyundai Avante (Elantra),ICE,18,5700
+Hyundai Avante (Elantra),ICE,18,5850
+Hyundai Avante (Elantra),ICE,18,6000
+Hyundai Avante (Elantra),ICE,18,6400
+Hyundai Avante (Elantra),ICE,18,6500
+Hyundai Avante (Elantra),ICE,18,6500
+Hyundai Avante (Elantra),ICE,18,6700
+Hyundai Avante (Elantra),ICE,18,6800
+Hyundai Avante (Elantra),ICE,18,6900
+Hyundai Avante (Elantra),ICE,19,3000
+Hyundai Avante (Elantra),ICE,19,4000
+Hyundai Avante (Elantra),ICE,19,4200
+Hyundai Avante (Elantra),ICE,19,4700
+Hyundai Avante (Elantra),ICE,19,4700
+Hyundai Avante (Elantra),ICE,19,4700
+Hyundai Avante (Elantra),ICE,19,5000
+Hyundai Avante (Elantra),ICE,19,5000
+Hyundai Avante (Elantra),ICE,19,5300
+Hyundai Avante (Elantra),ICE,19,5700
+Hyundai Avante (Elantra),ICE,20,3700
+Hyundai Avante (Elantra),ICE,20,4000
+Hyundai Avante (Elantra),ICE,20,4300
+Hyundai Avante (Elantra),ICE,20,4400
+Hyundai Avante (Elantra),ICE,20,4500
+Hyundai Avante (Elantra),ICE,20,4700
+Hyundai Avante (Elantra),ICE,20,4800
+Hyundai Avante (Elantra),ICE,20,5100
+Hyundai Avante (Elantra),ICE,20,5200
+Hyundai Avante (Elantra),ICE,20,5200
+Hyundai Avante (Elantra),ICE,21,3100
+Hyundai Avante (Elantra),ICE,21,3200
+Hyundai Avante (Elantra),ICE,21,3600
+Hyundai Avante (Elantra),ICE,21,3600
+Hyundai Avante (Elantra),ICE,21,3800
+Hyundai Avante (Elantra),ICE,21,3900
+Hyundai Avante (Elantra),ICE,21,4200
+Hyundai Avante (Elantra),ICE,21,4700
+Hyundai Avante (Elantra),ICE,22,2800
+Hyundai Avante (Elantra),ICE,22,3200
+Hyundai Avante (Elantra),ICE,22,3300
+Hyundai Avante (Elantra),ICE,22,3600
+Hyundai Avante (Elantra),ICE,22,3850
+Hyundai Avante (Elantra),ICE,22,4000
+Hyundai Avante (Elantra),ICE,22,4000
+Hyundai Avante (Elantra),ICE,22,4100
+Hyundai Avante (Elantra),ICE,22,4200
+Hyundai Avante (Elantra),ICE,22,4400
+Hyundai Avante (Elantra),ICE,22,4600
+Hyundai Avante (Elantra),ICE,22,5000
+Hyundai Avante (Elantra),ICE,22,5400
+Hyundai Avante (Elantra),ICE,23,2002
+Hyundai Avante (Elantra),ICE,23,3000
+Hyundai Avante (Elantra),ICE,23,3200
+Hyundai Avante (Elantra),ICE,23,3500
+Hyundai Avante (Elantra),ICE,23,3500
+Hyundai Avante (Elantra),ICE,23,3550
+Hyundai Avante (Elantra),ICE,23,3700
+Hyundai Avante (Elantra),ICE,23,3900
+Hyundai Avante (Elantra),ICE,23,4000
+Hyundai Avante (Elantra),ICE,23,4000
+Hyundai Avante (Elantra),ICE,23,4200
+Hyundai Avante (Elantra),ICE,24,2800
+Hyundai Avante (Elantra),ICE,24,2850
+Hyundai Avante (Elantra),ICE,24,2850
+Hyundai Avante (Elantra),ICE,24,2900
+Hyundai Avante (Elantra),ICE,24,2900
+Hyundai Avante (Elantra),ICE,24,2900
+Hyundai Avante (Elantra),ICE,24,2999
+Hyundai Avante (Elantra),ICE,24,3200
+Hyundai Avante (Elantra),ICE,24,3300
+Hyundai Avante (Elantra),ICE,24,3450
+Hyundai Avante (Elantra),ICE,24,3500
+Hyundai Avante (Elantra),ICE,24,3500
+Hyundai Avante (Elantra),ICE,24,3500
+Hyundai Avante (Elantra),ICE,24,3700
+Hyundai Avante (Elantra),ICE,24,3700
+Hyundai Avante (Elantra),ICE,24,3750
+Hyundai Avante (Elantra),ICE,24,3840
+Hyundai Avante (Elantra),ICE,24,3900
+Hyundai Avante (Elantra),ICE,24,4000
+Hyundai Avante (Elantra),ICE,24,4000
+Hyundai Avante (Elantra),ICE,24,4700
+Hyundai Avante (Elantra),ICE,25,2900
+Hyundai Avante (Elantra),ICE,25,2950
+Hyundai Avante (Elantra),ICE,25,3000
+Hyundai Avante (Elantra),ICE,25,3000
+Hyundai Avante (Elantra),ICE,25,3000
+Hyundai Avante (Elantra),ICE,25,3200
+Hyundai Avante (Elantra),ICE,25,3200
+Hyundai Avante (Elantra),ICE,25,3300
+Hyundai Avante (Elantra),ICE,25,3300
+Hyundai Avante (Elantra),ICE,25,3400
+Hyundai Avante (Elantra),ICE,25,3500
+Hyundai Avante (Elantra),ICE,25,3500
+Hyundai Avante (Elantra),ICE,25,3599
+Hyundai Avante (Elantra),ICE,25,3600
+Hyundai Avante (Elantra),ICE,25,3750
+Hyundai Avante (Elantra),ICE,25,3750
+Hyundai Avante (Elantra),ICE,25,3800
+Hyundai Avante (Elantra),ICE,25,3899
+Hyundai Avante (Elantra),ICE,25,3900
+Hyundai Avante (Elantra),ICE,25,3900
+Hyundai Avante (Elantra),ICE,25,4200
+Hyundai Avante (Elantra),ICE,25,4500
+Hyundai Avante (Elantra),ICE,26,700
+Hyundai Avante (Elantra),ICE,26,1800
+Hyundai Avante (Elantra),ICE,26,1900
+Hyundai Avante (Elantra),ICE,26,2200
+Hyundai Avante (Elantra),ICE,26,2700
+Hyundai Avante (Elantra),ICE,26,2700
+Hyundai Avante (Elantra),ICE,26,2750
+Hyundai Avante (Elantra),ICE,26,2800
+Hyundai Avante (Elantra),ICE,26,2800
+Hyundai Avante (Elantra),ICE,26,2800
+Hyundai Avante (Elantra),ICE,26,2850
+Hyundai Avante (Elantra),ICE,26,2900
+Hyundai Avante (Elantra),ICE,26,2900
+Hyundai Avante (Elantra),ICE,26,3000
+Hyundai Avante (Elantra),ICE,26,3000
+Hyundai Avante (Elantra),ICE,26,3100
+Hyundai Avante (Elantra),ICE,26,3100
+Hyundai Avante (Elantra),ICE,26,3200
+Hyundai Avante (Elantra),ICE,26,3200
+Hyundai Avante (Elantra),ICE,26,3250
+Hyundai Avante (Elantra),ICE,26,3300
+Hyundai Avante (Elantra),ICE,26,3500
+Hyundai Avante (Elantra),ICE,26,3550
+Hyundai Avante (Elantra),ICE,26,3600
+Hyundai Avante (Elantra),ICE,26,3700
+Hyundai Avante (Elantra),ICE,27,2300
+Hyundai Avante (Elantra),ICE,27,2300
+Hyundai Avante (Elantra),ICE,27,2500
+Hyundai Avante (Elantra),ICE,27,2700
+Hyundai Avante (Elantra),ICE,27,3000
+Hyundai Avante (Elantra),ICE,27,3000
+Hyundai Avante (Elantra),ICE,27,3100
+Hyundai Avante (Elantra),ICE,27,3400
+Hyundai Avante (Elantra),ICE,27,3500
+Hyundai Avante (Elantra),ICE,27,3500
+Hyundai Avante (Elantra),ICE,27,3700
+Hyundai Avante (Elantra),ICE,28,550
+Hyundai Avante (Elantra),ICE,28,800
+Hyundai Avante (Elantra),ICE,28,1350
+Hyundai Avante (Elantra),ICE,28,1800
+Hyundai Avante (Elantra),ICE,28,2100
+Hyundai Avante (Elantra),ICE,28,2200
+Hyundai Avante (Elantra),ICE,28,2300
+Hyundai Avante (Elantra),ICE,28,2300
+Hyundai Avante (Elantra),ICE,28,2300
+Hyundai Avante (Elantra),ICE,28,2400
+Hyundai Avante (Elantra),ICE,28,2400
+Hyundai Avante (Elantra),ICE,28,2500
+Hyundai Avante (Elantra),ICE,28,2500
+Hyundai Avante (Elantra),ICE,28,2500
+Hyundai Avante (Elantra),ICE,28,2600
+Hyundai Avante (Elantra),ICE,28,2600
+Hyundai Avante (Elantra),ICE,28,2600
+Hyundai Avante (Elantra),ICE,28,2600
+Hyundai Avante (Elantra),ICE,28,2700
+Hyundai Avante (Elantra),ICE,28,2700
+Hyundai Avante (Elantra),ICE,28,2770
+Hyundai Avante (Elantra),ICE,28,2800
+Hyundai Avante (Elantra),ICE,28,2800
+Hyundai Avante (Elantra),ICE,28,2900
+Hyundai Avante (Elantra),ICE,28,3000
+Hyundai Avante (Elantra),ICE,28,3000
+Hyundai Avante (Elantra),ICE,28,3000
+Hyundai Avante (Elantra),ICE,28,3200
+Hyundai Avante (Elantra),ICE,28,3200
+Hyundai Avante (Elantra),ICE,28,3750
+Hyundai Avante (Elantra),ICE,29,1650
+Hyundai Avante (Elantra),ICE,29,1700
+Hyundai Avante (Elantra),ICE,29,1800
+Hyundai Avante (Elantra),ICE,29,1900
+Hyundai Avante (Elantra),ICE,29,2000
+Hyundai Avante (Elantra),ICE,29,2000
+Hyundai Avante (Elantra),ICE,29,2200
+Hyundai Avante (Elantra),ICE,29,2200
+Hyundai Avante (Elantra),ICE,29,2250
+Hyundai Avante (Elantra),ICE,29,2300
+Hyundai Avante (Elantra),ICE,29,2400
+Hyundai Avante (Elantra),ICE,29,2400
+Hyundai Avante (Elantra),ICE,29,2500
+Hyundai Avante (Elantra),ICE,29,2500
+Hyundai Avante (Elantra),ICE,29,2600
+Hyundai Avante (Elantra),ICE,29,2600
+Hyundai Avante (Elantra),ICE,29,2600
+Hyundai Avante (Elantra),ICE,29,2700
+Hyundai Avante (Elantra),ICE,29,2700
+Hyundai Avante (Elantra),ICE,29,2700
+Hyundai Avante (Elantra),ICE,29,2800
+Hyundai Avante (Elantra),ICE,29,2850
+Hyundai Avante (Elantra),ICE,29,2900
+Hyundai Avante (Elantra),ICE,29,2900
+Hyundai Avante (Elantra),ICE,29,2900
+Hyundai Avante (Elantra),ICE,29,3000
+Hyundai Avante (Elantra),ICE,29,3000
+Hyundai Avante (Elantra),ICE,29,3000
+Hyundai Avante (Elantra),ICE,29,3100
+Hyundai Avante (Elantra),ICE,29,3200
+Hyundai Avante (Elantra),ICE,29,3200
+Hyundai Avante (Elantra),ICE,29,3300
+Hyundai Avante (Elantra),ICE,29,3500
+Hyundai Avante (Elantra),ICE,29,3700
+Hyundai Avante (Elantra),ICE,30,1400
+Hyundai Avante (Elantra),ICE,30,1500
+Hyundai Avante (Elantra),ICE,30,1800
+Hyundai Avante (Elantra),ICE,30,2100
+Hyundai Avante (Elantra),ICE,30,2150
+Hyundai Avante (Elantra),ICE,30,2300
+Hyundai Avante (Elantra),ICE,30,2400
+Hyundai Avante (Elantra),ICE,30,2450
+Hyundai Avante (Elantra),ICE,30,2500
+Hyundai Avante (Elantra),ICE,30,2500
+Hyundai Avante (Elantra),ICE,30,2600
+Hyundai Avante (Elantra),ICE,30,2600
+Hyundai Avante (Elantra),ICE,30,2600
+Hyundai Avante (Elantra),ICE,30,2650
+Hyundai Avante (Elantra),ICE,30,2700
+Hyundai Avante (Elantra),ICE,30,2700
+Hyundai Avante (Elantra),ICE,30,2700
+Hyundai Avante (Elantra),ICE,30,2800
+Hyundai Avante (Elantra),ICE,30,2800
+Hyundai Avante (Elantra),ICE,30,3000
+Hyundai Avante (Elantra),ICE,30,3500
+Hyundai Avante (Elantra),ICE,30,3500
+Mercedes-Benz E200,ICE,4,33900
+Mercedes-Benz E200,ICE,4,38000
+Mercedes-Benz E200,ICE,4,40500
+Mercedes-Benz E200,ICE,4,43000
+Mercedes-Benz E200,ICE,4,50000
+Mercedes-Benz E200,ICE,5,33500
+Mercedes-Benz E200,ICE,5,35000
+Mercedes-Benz E200,ICE,5,36500
+Mercedes-Benz E200,ICE,5,37000
+Mercedes-Benz E200,ICE,5,49000
+Mercedes-Benz E200,ICE,6,32800
+Mercedes-Benz E200,ICE,6,34000
+Mercedes-Benz E200,ICE,6,36500
+Mercedes-Benz E200,ICE,6,37000
+Mercedes-Benz E200,ICE,6,42000
+Mercedes-Benz E200,ICE,7,39999
+Mercedes-Benz E200,ICE,8,35500
+Mercedes-Benz E200,ICE,8,36500
+Mercedes-Benz E200,ICE,8,38000
+Mercedes-Benz E200,ICE,9,24900
+Mercedes-Benz E200,ICE,9,25500
+Mercedes-Benz E200,ICE,9,26700
+Mercedes-Benz E200,ICE,9,26800
+Mercedes-Benz E200,ICE,9,30500
+Mercedes-Benz E200,ICE,9,31500
+Mercedes-Benz E200,ICE,10,21500
+Mercedes-Benz E200,ICE,11,16000
+Mercedes-Benz E200,ICE,11,17900
+Mercedes-Benz E200,ICE,11,21000
+Mercedes-Benz E200,ICE,11,21500
+Mercedes-Benz E200,ICE,11,22000
+Mercedes-Benz E200,ICE,11,22300
+Mercedes-Benz E200,ICE,11,22500
+Mercedes-Benz E200,ICE,11,22800
+Mercedes-Benz E200,ICE,11,24500
+Mercedes-Benz E200,ICE,11,25000
+Mercedes-Benz E200,ICE,11,26000
+Mercedes-Benz E200,ICE,12,18700
+Mercedes-Benz E200,ICE,12,19000
+Mercedes-Benz E200,ICE,12,20450
+Mercedes-Benz E200,ICE,12,22800
+Mercedes-Benz E200,ICE,12,23000
+Mercedes-Benz E200,ICE,12,23900
+Mercedes-Benz E200,ICE,12,25000
+Mercedes-Benz E200,ICE,13,16800
+Mercedes-Benz E200,ICE,13,17500
+Mercedes-Benz E200,ICE,13,18000
+Mercedes-Benz E200,ICE,13,21000
+Mercedes-Benz E200,ICE,13,21400
+Mercedes-Benz E200,ICE,14,15800
+Mercedes-Benz E200,ICE,14,16500
+Mercedes-Benz E200,ICE,14,17900
+Mercedes-Benz E200,ICE,14,20500
+Mercedes-Benz E200,ICE,15,18200
+Mercedes-Benz E200,ICE,15,18500
+Mercedes-Benz E200,ICE,15,18900
+Mercedes-Benz E200,ICE,15,24000
+Mercedes-Benz E200,ICE,16,11700
+Mercedes-Benz E200,ICE,16,12500
+Mercedes-Benz E200,ICE,16,14200
+Mercedes-Benz E200,ICE,16,14500
+Mercedes-Benz E200,ICE,16,15200
+Mercedes-Benz E200,ICE,16,15500
+Mercedes-Benz E200,ICE,16,15700
+Mercedes-Benz E200,ICE,17,5500
+Mercedes-Benz E200,ICE,17,12500
+Mercedes-Benz E200,ICE,17,13300
+Mercedes-Benz E200,ICE,17,13900
+Mercedes-Benz E200,ICE,17,14000
+Mercedes-Benz E200,ICE,18,9800
+Mercedes-Benz E200,ICE,18,9999
+Mercedes-Benz E200,ICE,18,12000
+Mercedes-Benz E200,ICE,18,12500
+Mercedes-Benz E200,ICE,18,12800
+Mercedes-Benz E200,ICE,18,13400
+Mercedes-Benz E200,ICE,18,13500
+Mercedes-Benz E200,ICE,18,14000
+Mercedes-Benz E200,ICE,18,14250
+Mercedes-Benz E200,ICE,18,14400
+Mercedes-Benz E200,ICE,19,10500
+Mercedes-Benz E200,ICE,19,11300
+Mercedes-Benz E200,ICE,19,11900
+Mercedes-Benz E200,ICE,20,9500
+Mercedes-Benz E200,ICE,20,9750
+Mercedes-Benz E200,ICE,20,10200
+Mercedes-Benz E200,ICE,20,11000
+Mercedes-Benz E200,ICE,20,11700
+Mercedes-Benz E200,ICE,20,12500
+Mercedes-Benz E200,ICE,20,14300
+Mercedes-Benz E200,ICE,21,8200
+Mercedes-Benz E200,ICE,21,8800
+Mercedes-Benz E200,ICE,21,10000
+Mercedes-Benz E200,ICE,21,10900
+Mercedes-Benz E200,ICE,21,11700
+Mercedes-Benz E200,ICE,22,9000
+Mercedes-Benz E200,ICE,23,8500
+Mercedes-Benz E200,ICE,23,10000
+Mercedes-Benz E200,ICE,24,5500
+Mercedes-Benz E200,ICE,24,6500
+Mercedes-Benz E200,ICE,24,6700
+Mercedes-Benz E200,ICE,24,7000
+Mercedes-Benz E200,ICE,24,7250
+Mercedes-Benz E200,ICE,24,7800
+Mercedes-Benz E200,ICE,24,8000
+Mercedes-Benz E200,ICE,24,9000
+Mercedes-Benz E200,ICE,24,9300
+Mercedes-Benz E200,ICE,24,9500
+Mercedes-Benz E200,ICE,24,9800
+Mercedes-Benz E200,ICE,24,10000
+Mercedes-Benz E200,ICE,25,6000
+Mercedes-Benz E200,ICE,25,6500
+Mercedes-Benz E200,ICE,25,6900
+Mercedes-Benz E200,ICE,25,8800
+Mercedes-Benz E200,ICE,26,4500
+Mercedes-Benz E200,ICE,26,5200
+Mercedes-Benz E200,ICE,27,3500
+Mercedes-Benz E200,ICE,27,3800
+Mercedes-Benz E200,ICE,27,4000
+Mercedes-Benz E200,ICE,27,4500
+Mercedes-Benz E200,ICE,27,4800
+Mercedes-Benz E200,ICE,27,5499
+Mercedes-Benz E200,ICE,27,6000
+Mercedes-Benz E200,ICE,27,6200
+Mercedes-Benz E200,ICE,27,6500
+Mercedes-Benz E200,ICE,27,6900
+Mercedes-Benz E200,ICE,28,3500
+Mercedes-Benz E200,ICE,28,3800
+Mercedes-Benz E200,ICE,28,3850
+Mercedes-Benz E200,ICE,28,3950
+Mercedes-Benz E200,ICE,28,4500
+Mercedes-Benz E200,ICE,28,4700
+Mercedes-Benz E200,ICE,28,5000
+Mercedes-Benz E200,ICE,28,6000
+Mercedes-Benz E200,ICE,28,6250
+Mercedes-Benz E200,ICE,29,3500
+Mercedes-Benz E200,ICE,29,3800
+Mercedes-Benz E200,ICE,30,2500
+Mercedes-Benz E200,ICE,30,2600
+Mercedes-Benz E200,ICE,30,4000
+Mercedes-Benz E200,ICE,30,5500
+Mercedes-Benz E200,ICE,30,7150
+Mercedes-Benz E200,ICE,31,2200
+Mercedes-Benz E200,ICE,32,4000
+Mercedes-Benz E200,ICE,33,2500
+Mercedes-Benz E200,ICE,33,3300
+Mercedes-Benz E200,ICE,33,3500
+Mercedes-Benz E200,ICE,33,3900
+Mercedes-Benz E200,ICE,34,3300
+Mercedes-Benz E200,ICE,34,3400
+Mercedes-Benz E200,ICE,34,4300
+Mercedes-Benz E200,ICE,34,4500
+Mercedes-Benz E200,ICE,35,3500
+Mercedes-Benz E200,ICE,36,2700
+Mercedes-Benz E200,ICE,36,4800
+Mercedes-Benz E200,ICE,36,5400
+Mercedes-Benz E200,ICE,37,1010
+Mercedes-Benz E200,ICE,37,2500
+Mercedes-Benz E200,ICE,37,4500
+Mercedes-Benz E200,ICE,38,2500
+Mercedes-Benz E200,ICE,38,3000
+Mercedes-Benz E200,ICE,38,3500
+Mercedes-Benz E200,ICE,39,2700
+Mercedes-Benz E200,ICE,39,2800
+Mercedes-Benz E200,ICE,41,2400
+Mercedes-Benz E200,ICE,41,2500
+Mercedes-Benz E200,ICE,42,1100
+Mercedes-Benz E200,ICE,42,1200
+Mercedes-Benz E200,ICE,42,1700
+Mercedes-Benz E200,ICE,43,1100
+Mercedes-Benz E200,ICE,43,1400
+Mercedes-Benz E200,ICE,43,1800
+Mercedes-Benz E200,ICE,43,2400
+Mercedes-Benz E200,ICE,43,3200
+Mercedes-Benz E200,ICE,43,3500
+Mercedes-Benz E200,ICE,45,1500
+Mercedes-Benz E200,ICE,46,1300
+Mercedes-Benz E200,ICE,49,3300
+Mercedes-Benz E200,ICE,50,3400
+Mercedes-Benz E200,ICE,52,2500
+Toyota Corolla,ICE,4,14300
+Toyota Corolla,ICE,4,14700
+Toyota Corolla,ICE,4,15300
+Toyota Corolla,ICE,5,14800
+Toyota Corolla,ICE,5,15000
+Toyota Corolla,ICE,6,11950
+Toyota Corolla,ICE,6,12000
+Toyota Corolla,ICE,6,12700
+Toyota Corolla,ICE,6,13700
+Toyota Corolla,ICE,7,11850
+Toyota Corolla,ICE,7,13500
+Toyota Corolla,ICE,8,10200
+Toyota Corolla,ICE,8,10300
+Toyota Corolla,ICE,8,10800
+Toyota Corolla,ICE,9,10000
+Toyota Corolla,ICE,9,10500
+Toyota Corolla,ICE,9,10600
+Toyota Corolla,ICE,9,11250
+Toyota Corolla,ICE,9,11500
+Toyota Corolla,ICE,9,11800
+Toyota Corolla,ICE,9,12000
+Toyota Corolla,ICE,10,8800
+Toyota Corolla,ICE,10,9700
+Toyota Corolla,ICE,10,10800
+Toyota Corolla,ICE,10,11900
+Toyota Corolla,ICE,10,12000
+Toyota Corolla,ICE,11,7300
+Toyota Corolla,ICE,11,8000
+Toyota Corolla,ICE,11,9200
+Toyota Corolla,ICE,11,9200
+Toyota Corolla,ICE,11,9300
+Toyota Corolla,ICE,11,10200
+Toyota Corolla,ICE,12,8700
+Toyota Corolla,ICE,12,8800
+Toyota Corolla,ICE,12,8900
+Toyota Corolla,ICE,12,9200
+Toyota Corolla,ICE,12,10000
+Toyota Corolla,ICE,13,7500
+Toyota Corolla,ICE,13,7500
+Toyota Corolla,ICE,13,7800
+Toyota Corolla,ICE,13,8500
+Toyota Corolla,ICE,13,8500
+Toyota Corolla,ICE,13,8800
+Toyota Corolla,ICE,13,9000
+Toyota Corolla,ICE,13,9100
+Toyota Corolla,ICE,13,10600
+Toyota Corolla,ICE,14,9500
+Toyota Corolla,ICE,14,9870
+Toyota Corolla,ICE,15,7500
+Toyota Corolla,ICE,15,8500
+Toyota Corolla,ICE,15,9600
+Toyota Corolla,ICE,16,7000
+Toyota Corolla,ICE,16,7300
+Toyota Corolla,ICE,16,7500
+Toyota Corolla,ICE,16,7900
+Toyota Corolla,ICE,16,8500
+Toyota Corolla,ICE,17,5000
+Toyota Corolla,ICE,17,6500
+Toyota Corolla,ICE,17,8000
+Toyota Corolla,ICE,17,8500
+Toyota Corolla,ICE,20,6000
+Toyota Corolla,ICE,20,6850
+Toyota Corolla,ICE,20,7000
+Toyota Corolla,ICE,21,4600
+Toyota Corolla,ICE,21,5800
+Toyota Corolla,ICE,22,4300
+Toyota Corolla,ICE,22,4400
+Toyota Corolla,ICE,22,4999
+Toyota Corolla,ICE,23,3800
+Toyota Corolla,ICE,24,2100
+Toyota Corolla,ICE,24,2800
+Toyota Corolla,ICE,26,1550
+Toyota Corolla,ICE,26,3500
+Toyota Corolla,ICE,27,3000
+Toyota Corolla,ICE,27,3000
+Toyota Corolla,ICE,28,800
+Toyota Corolla,ICE,29,1900
+Toyota Corolla,ICE,29,2400
+Toyota Corolla,ICE,29,2500
+Toyota Corolla,ICE,30,2400
+Toyota Corolla,ICE,30,2700
+Toyota Corolla,ICE,31,1800
+Toyota Corolla,ICE,31,2000
+Toyota Corolla,ICE,31,2200
+Toyota Corolla,ICE,32,1400
+Toyota Corolla,ICE,32,2200
+Toyota Corolla,ICE,32,2500
+Toyota Corolla,ICE,32,2600
+Toyota Corolla,ICE,32,3000
+Toyota Corolla,ICE,33,900
+Toyota Corolla,ICE,33,1350
+Toyota Corolla,ICE,33,1550
+Toyota Corolla,ICE,33,1550
+Toyota Corolla,ICE,33,2000
+Toyota Corolla,ICE,33,2200
+Toyota Corolla,ICE,33,2200
+Toyota Corolla,ICE,33,2500
+Toyota Corolla,ICE,33,2600
+Toyota Corolla,ICE,34,1600
+Toyota Corolla,ICE,34,1700
+Toyota Corolla,ICE,34,2500
+Toyota Corolla,ICE,35,1300
+Toyota Corolla,ICE,35,1800
+Toyota Corolla,ICE,35,2111
+Toyota Corolla,ICE,39,1900
+Toyota Corolla,ICE,43,1700
+Toyota Corolla,ICE,44,2300

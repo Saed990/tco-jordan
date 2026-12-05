@@ -1,0 +1,13 @@
+powertrain,source,ratio_to_ICEV
+HEV,"Gouto and Kato (2025), Japan, owner survey (n = 2,770), regression",0.8824969025845955
+HEV,"Propfe et al. (2012), Germany, component model",0.9405255878284924
+HEV,"Burnham et al. (2021), US, small SUV, 15 years",0.9045709703287891
+HEV,"Epyx (2024), UK fleet data, first 3 years",0.9011235955056179
+HEV,"NYC Fleet (2014), US city fleet sedans",0.6319341602327336
+BEV,"Gouto and Kato (2025), Japan, owner survey (n = 2,770), regression",0.7535197878597173
+BEV,"Propfe et al. (2012), Germany, component model",0.8118948824343015
+BEV,"Burnham et al. (2021), US, small SUV, 15 years",0.6519647153167603
+BEV,"Harto (2020), US, Consumer Reports owner survey",0.5081967213114754
+BEV,"Epyx (2024), UK fleet data, first 3 years",0.6022471910112359
+BEV,"Logtenberg et al. (2018), Canada, service-cost estimates",0.5365853658536585
+BEV,"We Predict (2021), US dealer repair orders, first 3 years",0.6862483311081442

@@ -1,0 +1,12 @@
+{
+ "drift": 0.029756338723179523,
+ "volatility": 0.14891223589277858,
+ "n_months": 169,
+ "current_usd": 1.4104372355430184,
+ "real_min_usd": 0.8660234364057384,
+ "real_min_month": "2016-02-01",
+ "real_max_usd": 1.502672967156477,
+ "real_max_month": "2022-08-01",
+ "real_mean_usd": 1.2427361918913065,
+ "share_of_months_below_current": 0.834319526627219
+}

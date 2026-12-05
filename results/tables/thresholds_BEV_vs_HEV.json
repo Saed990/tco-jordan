@@ -1,0 +1,10 @@
+{
+ "gasoline_usd_l": 0.833549029210089,
+ "gasoline_usd_l_BEV_vs_ICE": 0.5880402182085109,
+ "km_yr": 3854.5642315001787,
+ "dep_BEV": null,
+ "eta_evb_yr": 3.439888274594929,
+ "equal_price_usd": 82387.97363634611,
+ "electricity_usd_kwh": 0.33898533435589384,
+ "share_replaced_10yr_at_eta_threshold": 1.0
+}

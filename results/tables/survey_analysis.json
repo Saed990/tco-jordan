@@ -1,0 +1,52 @@
+{
+ "n": {
+  "BEV": 11,
+  "HEV": 18,
+  "ICEV": 40
+ },
+ "n_total": 69,
+ "median_age": {
+  "BEV": 3.5,
+  "HEV": 8.0,
+  "ICEV": 12.0
+ },
+ "share_any_common": {
+  "BEV": 0.18181818181818182,
+  "HEV": 0.5,
+  "ICEV": 0.675
+ },
+ "p_any_common_permutation": 0.0129,
+ "poisson_n": 68,
+ "p_count_powertrain_LR": 0.07302770675651636,
+ "rate_ratio_HEV": 0.970584226043436,
+ "p_rate_ratio_HEV": 0.9264914155429073,
+ "rate_ratio_BEV": 0.250077450225193,
+ "p_rate_ratio_BEV": 0.06361501334782184,
+ "poisson_dispersion": 0.9314576401558752,
+ "n_cost_items": 28,
+ "median_cost_jod": {
+  "BEV": 45.0,
+  "HEV": 45.0,
+  "ICEV": 50.0
+ },
+ "p_cost_kruskal": 0.6819347121532491,
+ "n_cost_regression": 28,
+ "p_cost_powertrain_wald": 0.40538591248982125,
+ "cost_price_elasticity": 0.9210602560342859,
+ "p_cost_price": 0.0013041749362287022,
+ "p_cost_age": 0.3380143051135782,
+ "median_annual_spend_jod": {
+  "BEV": 75.0,
+  "HEV": 175.0,
+  "ICEV": 175.0
+ },
+ "mean_annual_spend_jod": {
+  "BEV": 250.0,
+  "HEV": 288.8888888888889,
+  "ICEV": 285.0
+ },
+ "p_spend_kruskal": 0.12280163236067487,
+ "p_spend_BEV_vs_rest": 0.04470216497695823,
+ "p_spend_BEV_age_adjusted": 0.13629189668533262,
+ "p_spend_HEV_age_adjusted": 0.957705709154918
+}
